@@ -1,0 +1,6 @@
+{
+  "name": "FluidmotionTV Mobile Persistent Companion",
+  "description": "Private dedicated mobile companion for Tim under the fluid motion of the future framework, featuring Dragon 9 temporal mechanics, persistent memory, and multimodal processing.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
